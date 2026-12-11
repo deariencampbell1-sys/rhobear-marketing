@@ -1,0 +1,3 @@
+# rhobear.ai is Cloudflare Pages. A host-level redirect works with JavaScript off; buy/mcp.html is the fallback elsewhere.
+/buy/mcp https://api.rhobear.ai/buy/mcp 301
+/buy/mcp/ https://api.rhobear.ai/buy/mcp 301

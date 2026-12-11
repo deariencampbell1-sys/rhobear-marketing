@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RHOBEAR Forge: turn a picture into a 3D model</title>
+<meta name="description" content="Forge is a 3D engine. The Forge MCP is that engine running on our computers, so there is nothing to install.">
+<link rel="canonical" href="https://rhobear.ai/forge.html">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" sizes="any">
+<link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RHOBEAR">
+<meta property="og:title" content="RHOBEAR Forge: turn a picture into a 3D model">
+<meta property="og:description" content="Forge is a 3D engine. The Forge MCP is that engine running on our computers, so there is nothing to install.">
+<meta property="og:url" content="https://rhobear.ai/forge.html">
+<meta property="og:image" content="https://rhobear.ai/assets/light/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="RHOBEAR Forge: turn a picture into a 3D model">
+<meta name="twitter:description" content="Forge is a 3D engine. The Forge MCP is that engine running on our computers, so there is nothing to install.">
+<meta name="twitter:image" content="https://rhobear.ai/assets/light/og.png">
+<link rel="stylesheet" href="/assets/light/light.css">
+<script src="/assets/light/remember.js" defer></script>
+<script src="/assets/light/reveal.js" defer></script>
+</head>
+<body data-product="forge">
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="/" aria-label="RHOBEAR home">RHOBEAR</a>
+    <nav class="links" aria-label="Products"><a href="/#mcp" data-product="mcp">MCP connectors</a><a href="/voice.html" data-product="voice">Voice</a><a href="/#speech" data-product="speech">Speech to text</a><a href="/herald.html" data-product="herald">Herald</a><a href="/forge.html" data-product="forge">Forge</a><a href="/#api" data-product="api">API</a><a href="/#server" data-product="server">Servers</a><a href="/#reviews" data-product="reviews">Reviews</a></nav>
+    <details class="menu"><summary>Menu</summary><nav aria-label="Products"><a href="/#mcp" data-product="mcp">MCP connectors</a><a href="/voice.html" data-product="voice">Voice</a><a href="/#speech" data-product="speech">Speech to text</a><a href="/herald.html" data-product="herald">Herald</a><a href="/forge.html" data-product="forge">Forge</a><a href="/#api" data-product="api">API</a><a href="/#server" data-product="server">Servers</a><a href="/#reviews" data-product="reviews">Reviews</a></nav></details>
+    <a class="nav-cta" href="/#connect"><span class="btn btn-sm">Connect</span></a>
+  </div>
+</header>
+
+<main>
+  <section class="band hero" id="forge">
+    <div class="wrap center roomy">
+      <img class="mark" src="/assets/light/img/forge.webp" alt="" width="512" height="512">
+      <p class="eyebrow">Forge</p>
+      <h1>Turn a picture into a 3D model.</h1>
+      <p class="lead">Forge is a 3D engine, and the Forge MCP is that engine running on our computers, so you install nothing.</p>
+      <p class="note">3D generation runs on TRELLIS.</p>
+      <div class="actions"><a class="btn" href="#connect">How to connect</a></div>
+    </div>
+    <div class="wrap">
+      <figure class="tile tile-hero photo"><img src="/assets/light/img/forge-model.webp" alt="" width="800" height="800"></figure>
+    </div>
+  </section>
+
+  <section class="band" id="story">
+    <div class="wrap center">
+      <p class="eyebrow reveal">How it goes</p>
+      <h2 class="reveal">A picture. A model. A cup cozy.</h2>
+      <p class="lead reveal">Your agent uses Forge's tools from any chat: make, shape, fit and export.</p>
+    </div>
+    <div class="wrap">
+      <ol class="steps four reveal"><li><b>Ask for a picture</b>Ask ChatGPT, or any AI, for a picture.</li><li><b>Pass the link</b>Your agent passes the picture's link to Forge through our MCP.</li><li><b>Get the model</b>Forge turns it into a 3D model.</li><li><b>Then a cup cozy</b>Ask for a cup cozy, and Forge makes a fitted sleeve for a can or a pint.</li></ol>
+    </div>
+  </section>
+
+  <section class="band" id="tools">
+    <div class="wrap center">
+      <p class="eyebrow reveal">What your agent can do</p>
+      <h2 class="reveal">Make, shape, fit and export.</h2>
+    </div>
+    <div class="wrap">
+      <div class="grid reveal"><div class="card"><p class="name">Make a model</p><p>From a prompt, or from a picture by its link.</p><p class="tag"><code>forge.make</code></p></div><div class="card"><p class="name">Split</p><p>Cut to your printer's bed with keyed or dowel joins, or split a part into colour bands.</p><p class="tag"><code>forge.fit_bed, forge.part_bands</code></p></div><div class="card"><p class="name">Resize and reshape</p><p>Resize, rotate, mirror, lay flat. Twist, taper, bend, smooth.</p><p class="tag"><code>forge.part_transform, forge.part_reshape</code></p></div><div class="card"><p class="name">Fitted sleeves</p><p>Can cozies and a tapered pint sleeve.</p><p class="tag"><code>forge.part_add</code></p></div><div class="card"><p class="name">Texture and text</p><p>Knurl, ribs, waves and dots. Text on a part.</p><p class="tag"><code>forge.part_texture, forge.part_text</code></p></div><div class="card"><p class="name">Join and cut</p><p>Join two parts, or cut one out of the other.</p><p class="tag"><code>forge.part_combine</code></p></div><div class="card"><p class="name">Print check and fix</p><p>Finds thin walls and holes, then thickens the part or prints it bigger.</p><p class="tag"><code>forge.print_check, forge.print_fix</code></p></div><div class="card"><p class="name">Paint per part</p><p>Paint by brush, and set a filament for each part.</p><p class="tag"><code>forge.part_paint, forge.part_filament</code></p></div><div class="card"><p class="name">Render and export</p><p>Render a picture. Export 3MF or STL.</p><p class="tag"><code>forge.render, forge.export</code></p></div></div>
+    </div>
+  </section>
+
+  <section class="band" id="price">
+    <div class="wrap center">
+      <p class="eyebrow reveal">Price</p>
+      <h2 class="reveal">Charged per model.</h2>
+      <p class="lead reveal">3D models are charged at our cost + 20%, never from an MCP pack.</p>
+    </div>
+  </section>
+
+  <section class="band" id="connect">
+    <div class="wrap center">
+      <p class="eyebrow reveal">Connect</p>
+      <h2 class="reveal">Paste the address. Sign in.</h2>
+      <p class="lead reveal">Paste the server address into your AI app, then sign in with your RHOBEAR account.</p>
+    </div>
+    <div class="wrap">
+      <ol class="steps four plain reveal"><li><b>ChatGPT</b>On chatgpt.com open Plugins, then +, then Add custom MCP server. Name it RHOBEAR, paste the server address and keep sign-in on OAuth.</li><li><b>Claude</b>On claude.ai open Settings, then Connectors, then Add custom connector. Name it RHOBEAR, paste the server address, then Connect and sign in.</li><li><b>Claude Code</b>Run claude mcp add --transport http rhobear https://api.rhobear.ai/mcp, then /mcp to sign in.</li><li><b>Gemini</b>On gemini.google.com open Settings, then Developer mode, then Create new, and paste the server address. Sign in when Gemini opens the RHOBEAR page.</li></ol>
+      <div class="after reveal">
+        <p class="addr"><code>https://api.rhobear.ai/mcp</code><button type="button" data-copy="https://api.rhobear.ai/mcp" data-done="Copied">Copy</button></p>
+        <p class="note">Any other MCP client: Streamable HTTP at the server address, OAuth 2.1 with dynamic registration and PKCE.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="get">
+    <div class="wrap center">
+      <p class="eyebrow reveal">Get it</p>
+      <h2 class="reveal">Three steps, one account.</h2>
+      <p class="lead reveal">The same RHOBEAR account works for everything you buy from us.</p>
+      <div class="actions reveal"><a class="btn" href="/buy/mcp">Pick a pack</a></div>
+    </div>
+    <div class="wrap">
+      <ol class="steps three reveal"><li><b>Sign in</b>With Apple, Google or a link we email you.</li><li><b>Pick</b>An MCP pack, from $2.99 a month. 3D models are charged per model.</li><li><b>Pay</b>Stripe takes the payment. Cancel a monthly plan any time.</li></ol>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-cols">
+      <nav aria-label="Products"><p>Products</p><a href="/mcp/">MCP connectors</a><a href="/buy/mcp">MCP packs</a><a href="/voice.html">Voice</a><a href="/#speech">Speech to text</a><a href="/herald.html">Herald</a><a href="/forge.html">Forge</a><a href="https://api.rhobear.ai/buy/api">API</a><a href="/catalog.html">Catalog</a><a href="/#server">Servers</a><a href="https://reviews.rhobear.ai/">Reviews</a></nav>
+      <nav aria-label="More"><p>More</p><a href="/#connect">How to connect</a><a href="https://community.rhobear.ai/">Community</a><a href="/tools.html">Tools</a><a href="/testing-grounds.html">Testing grounds</a><a href="/support.html">Support</a><a href="mailto:hello@rhobear.ai">Contact us</a></nav>
+      <nav aria-label="Safety and legal"><p>Safety and legal</p><a href="/child-safety.html">Child safety</a><a href="/report.html">Report a concern</a><a href="/law-enforcement.html">Law enforcement</a><a href="/usage-policy.html">Usage policy</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></nav>
+      <nav aria-label="Follow"><p>Follow</p><a href="https://github.com/rhobear-ai">GitHub</a><a href="https://x.com/rhobearai">X</a><a href="https://instagram.com/rhobear.ai">Instagram</a></nav>
+    </div>
+    <p>RHOBEAR is made by Sun Sponge LLC.</p>
+  </div>
+</footer>
+</body>
+</html>

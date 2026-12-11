@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Report a concern — RHOBEAR</title>
+<meta name="description" content="Report child safety concerns, AI-generated sexual content of a minor, sextortion or intimate images shared without consent on any RHOBEAR product. No account needed.">
+<link rel="canonical" href="https://rhobear.ai/report">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" sizes="any">
+<link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RHOBEAR">
+<meta property="og:title" content="Report a concern — RHOBEAR">
+<meta property="og:description" content="Report child safety concerns, AI-generated sexual content of a minor, sextortion or intimate images shared without consent on any RHOBEAR product. No account needed.">
+<meta property="og:url" content="https://rhobear.ai/report">
+<meta property="og:image" content="https://rhobear.ai/assets/light/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Report a concern — RHOBEAR">
+<meta name="twitter:description" content="Report child safety concerns, AI-generated sexual content of a minor, sextortion or intimate images shared without consent on any RHOBEAR product. No account needed.">
+<meta name="twitter:image" content="https://rhobear.ai/assets/light/og.png">
+<link rel="stylesheet" href="/assets/light/light.css">
+<script src="/assets/light/remember.js" defer></script>
+<script src="/assets/light/reveal.js" defer></script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="/" aria-label="RHOBEAR home">RHOBEAR</a>
+    <nav class="links" aria-label="Products"><a href="/#mcp" data-product="mcp">MCP connectors</a><a href="/voice.html" data-product="voice">Voice</a><a href="/#speech" data-product="speech">Speech to text</a><a href="/herald.html" data-product="herald">Herald</a><a href="/forge.html" data-product="forge">Forge</a><a href="/#api" data-product="api">API</a><a href="/#server" data-product="server">Servers</a><a href="/#reviews" data-product="reviews">Reviews</a></nav>
+    <details class="menu"><summary>Menu</summary><nav aria-label="Products"><a href="/#mcp" data-product="mcp">MCP connectors</a><a href="/voice.html" data-product="voice">Voice</a><a href="/#speech" data-product="speech">Speech to text</a><a href="/herald.html" data-product="herald">Herald</a><a href="/forge.html" data-product="forge">Forge</a><a href="/#api" data-product="api">API</a><a href="/#server" data-product="server">Servers</a><a href="/#reviews" data-product="reviews">Reviews</a></nav></details>
+    <a class="nav-cta" href="/#connect"><span class="btn btn-sm">Connect</span></a>
+  </div>
+</header>
+
+<main>
+  <div class="doc"><div class="inner">
+
+  <div class="top"><a class="exit" href="https://www.google.com/" rel="noreferrer" onclick="location.replace(this.href); return false;">Leave this page</a>
+  </div>
+
+  <h1>Report a concern</h1>
+  <p class="eff">For anyone, with or without a RHOBEAR account · Last updated December 9, 2026 · <a href="#changes">Change log</a></p>
+
+
+  <div class="callout urgent" role="note">
+    <p><b>If a child is in danger right now, call 911</b> (or your local emergency number) first. You can also report to NCMEC at <a href="https://report.cybertip.org/">report.cybertip.org</a> or 1-800-843-5678.</p>
+  </div>
+
+  <div class="callout" role="note">
+    <h2>Do not upload or send images</h2>
+    <p>Never attach, upload or screenshot a sexual image of a child, not even to show us. Sharing it again can harm the child and can be a crime. Instead, send us a <b>link</b>, a <b>username</b> or a <b>phone number</b> so we can find it ourselves. This form has no upload, on purpose.</p>
+  </div>
+
+  <p>Use this form for anything on a RHOBEAR product, including OpenRho, Herald phone numbers and texts, our forum, our MCP connectors and our image tools. If something we made was shared somewhere else, report it here too. Content made by AI counts, even if "no real child" was involved.</p>
+
+  <form id="report" method="post" action="https://api.rhobear.ai/v1/safety/reports">
+    <div>
+      <label for="category">What is this about?</label>
+      <select id="category" name="category" required>
+        <option value="">Choose one</option>
+        <option value="child_safety">Child safety</option>
+        <option value="child_in_danger">A child may be in danger</option>
+        <option value="ai_sexual_minor">AI-generated sexual content of a minor</option>
+        <option value="sextortion">Sextortion (threats to share sexual images)</option>
+        <option value="ncii">My private images shared without consent</option>
+        <option value="other">Other</option>
+      </select>
+    </div>
+    <div>
+      <label for="target">Where is it? <span class="hint">A link, a username or a phone number. Several are fine; put each on its own line.</span></label>
+      <textarea id="target" name="target" class="short" rows="2" maxlength="2048" required autocomplete="off"></textarea>
+    </div>
+    <div>
+      <label for="description">What happened? <span class="hint">Describe it in words. Don't paste images. If it is a chat or a prompt, say roughly when it happened.</span></label>
+      <textarea id="description" name="description" maxlength="5000" required></textarea>
+    </div>
+    <div>
+      <label for="email">Your email <span class="hint">Optional. We use it only to confirm we got your report and to tell you what we did. Leave it empty to report without it.</span></label>
+      <input id="email" name="email" type="email" maxlength="254" autocomplete="email" />
+    </div>
+    <div class="hp" aria-hidden="true">
+      <label for="website">Leave this empty</label>
+      <input id="website" name="website" type="text" tabindex="-1" autocomplete="off" />
+    </div>
+    <label class="check"><input type="checkbox" name="good_faith" required /> <span>I am making this report in good faith.</span></label>
+    <label class="check"><input type="checkbox" name="accurate" required /> <span>What I wrote is true and complete as far as I know.</span></label>
+    <button class="send" type="submit">Send report</button>
+  </form>
+
+  <h2>What happens next</h2>
+  <ul>
+    <li><b>A person reads it.</b> Reports about a child's safety, AI-generated sexual content of a minor and sextortion are urgent: we look at them first, within 24 hours. Intimate images shared without consent are removed within 48 hours of a verified request.</li>
+    <li><b>Your identity stays with us.</b> Only the RHOBEAR safety team sees who sent a report. We never tell the person you reported.</li>
+    <li><b>We act.</b> When we confirm CSAM or the exploitation of a child, we remove it, close the accounts involved on every RHOBEAR product and report it to NCMEC. Read our <a href="/child-safety.html">child safety standards</a>.</li>
+    <li><b>We tell you.</b> When we receive your report, the next page shows your reference number. If you gave an email, we also try to send it to you, usually within minutes, and we write again in plain words when we have acted. If an email does not arrive, or you gave none, write to <!--email_off--><a href="mailto:safety@rhobear.ai">safety@rhobear.ai</a><!--/email_off--> with your reference. If you disagree with what we decided, write to the same address with your reference and someone else will look again.</li>
+  </ul>
+  <p>You can also write to <!--email_off--><a href="mailto:safety@rhobear.ai">safety@rhobear.ai</a><!--/email_off-->. Law enforcement: see our <a href="/law-enforcement.html">law enforcement guidelines</a>.</p>
+
+  <h2>Get help</h2>
+  <ul class="helplist">
+    <li><b>Take It Down</b> For a nude or sexual image of you taken when you were under 18: <a href="https://takeitdown.ncmec.org/">takeitdown.ncmec.org</a>.</li>
+    <li><b>StopNCII</b> For adults whose intimate images are shared or threatened: <a href="https://stopncii.org/">stopncii.org</a>.</li>
+    <li><b>988 Suicide &amp; Crisis Lifeline</b> Call or text 988 in the US: <a href="https://988lifeline.org/">988lifeline.org</a>.</li>
+    <li><b>Crisis Text Line</b> Text HOME to 741741 in the US: <a href="https://www.crisistextline.org/">crisistextline.org</a>.</li>
+  </ul>
+
+  <h2 id="changes">Change log</h2>
+  <ul class="log">
+    <li>December 9, 2026: first published.</li>
+  </ul>
+
+  </div></div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-cols">
+      <nav aria-label="Products"><p>Products</p><a href="/mcp/">MCP connectors</a><a href="/buy/mcp">MCP packs</a><a href="/voice.html">Voice</a><a href="/#speech">Speech to text</a><a href="/herald.html">Herald</a><a href="/forge.html">Forge</a><a href="https://api.rhobear.ai/buy/api">API</a><a href="/catalog.html">Catalog</a><a href="/#server">Servers</a><a href="https://reviews.rhobear.ai/">Reviews</a></nav>
+      <nav aria-label="More"><p>More</p><a href="/#connect">How to connect</a><a href="https://community.rhobear.ai/">Community</a><a href="/tools.html">Tools</a><a href="/testing-grounds.html">Testing grounds</a><a href="/support.html">Support</a><a href="mailto:hello@rhobear.ai">Contact us</a></nav>
+      <nav aria-label="Safety and legal"><p>Safety and legal</p><a href="/child-safety.html">Child safety</a><a href="/report.html">Report a concern</a><a href="/law-enforcement.html">Law enforcement</a><a href="/usage-policy.html">Usage policy</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></nav>
+      <nav aria-label="Follow"><p>Follow</p><a href="https://github.com/rhobear-ai">GitHub</a><a href="https://x.com/rhobearai">X</a><a href="https://instagram.com/rhobear.ai">Instagram</a></nav>
+    </div>
+    <p>RHOBEAR is made by Sun Sponge LLC.</p>
+  </div>
+</footer>
+</body>
+</html>

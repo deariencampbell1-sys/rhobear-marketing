@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RHOBEAR Catalog: who hosts each model</title>
+<meta name="description" content="Text, speech and 3D. Each one is hosted by RHOBEAR or by the provider named beside it.">
+<link rel="canonical" href="https://rhobear.ai/catalog.html">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" sizes="any">
+<link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RHOBEAR">
+<meta property="og:title" content="RHOBEAR Catalog: who hosts each model">
+<meta property="og:description" content="Text, speech and 3D. Each one is hosted by RHOBEAR or by the provider named beside it.">
+<meta property="og:url" content="https://rhobear.ai/catalog.html">
+<meta property="og:image" content="https://rhobear.ai/assets/light/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="RHOBEAR Catalog: who hosts each model">
+<meta name="twitter:description" content="Text, speech and 3D. Each one is hosted by RHOBEAR or by the provider named beside it.">
+<meta name="twitter:image" content="https://rhobear.ai/assets/light/og.png">
+<link rel="stylesheet" href="/assets/light/light.css">
+<script src="/assets/light/remember.js" defer></script>
+<script src="/assets/light/reveal.js" defer></script>
+<script src="/assets/light/catalog.js" defer></script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="/" aria-label="RHOBEAR home">RHOBEAR</a>
+    <nav class="links" aria-label="Products"><a href="/#mcp" data-product="mcp">MCP connectors</a><a href="/voice.html" data-product="voice">Voice</a><a href="/#speech" data-product="speech">Speech to text</a><a href="/herald.html" data-product="herald">Herald</a><a href="/forge.html" data-product="forge">Forge</a><a href="/#api" data-product="api">API</a><a href="/#server" data-product="server">Servers</a><a href="/#reviews" data-product="reviews">Reviews</a></nav>
+    <details class="menu"><summary>Menu</summary><nav aria-label="Products"><a href="/#mcp" data-product="mcp">MCP connectors</a><a href="/voice.html" data-product="voice">Voice</a><a href="/#speech" data-product="speech">Speech to text</a><a href="/herald.html" data-product="herald">Herald</a><a href="/forge.html" data-product="forge">Forge</a><a href="/#api" data-product="api">API</a><a href="/#server" data-product="server">Servers</a><a href="/#reviews" data-product="reviews">Reviews</a></nav></details>
+    <a class="nav-cta" href="/#connect"><span class="btn btn-sm">Connect</span></a>
+  </div>
+</header>
+
+<main>
+  <section class="band hero" id="catalog">
+    <div class="wrap center roomy">
+      <p class="eyebrow">Catalog</p>
+      <h1>Models we host, then the marketplace.</h1>
+      <p class="lead">Text, speech and 3D, each hosted by RHOBEAR or by the provider named beside it. The text models and speech to text work with one API key.</p>
+      <div class="actions"><a class="btn" href="https://api.rhobear.ai/buy/api">Get an API key</a></div>
+    </div>
+  </section>
+
+  <section class="band feed-band" id="rows">
+    <div class="wrap">
+      <p class="chips filter" role="group" aria-label="Kind" data-filter="kind"><button type="button" class="chip on" aria-pressed="true">All</button><button type="button" class="chip" aria-pressed="false">Text</button><button type="button" class="chip" aria-pressed="false">Voice</button><button type="button" class="chip" aria-pressed="false">Speech</button><button type="button" class="chip" aria-pressed="false">3D</button></p>
+      <div class="table-scroll"><table class="catalog">
+        <thead><tr><th>Model</th><th>Kind</th><th>Hosted by</th><th>Price</th></tr></thead>
+        <tbody><tr data-kind="Voice"><td><b><img class="logo" src="/assets/light/logos/qwen.png" alt="" width="20" height="20">Qwen3-TTS 1.7B</b><small>Premium voices · Alibaba</small></td><td>Voice</td><td><span class="host ours">RHOBEAR</span></td><td class="num" data-label="Price"><a class="more" href="/voice.html">Hear it</a></td></tr><tr data-kind="Voice"><td><b>Pocket TTS</b><small>Standard voices · Kyutai</small></td><td>Voice</td><td><span class="host ours">RHOBEAR</span></td><td class="num" data-label="Price">$4 <small>/ M characters</small> <a class="more" href="/voice.html">Hear it</a></td></tr><tr data-kind="Speech"><td><b>rhobear-asr-fast</b><small>Audio files, English</small></td><td>Speech</td><td><span class="host ours">RHOBEAR</span></td><td class="num" data-label="Price">$0.0003 <small>/ min</small></td></tr><tr data-kind="Speech"><td><b><img class="logo" src="/assets/light/logos/nvidia.png" alt="" width="20" height="20">nemotron-en-0.6b</b><small>Live stream, English · NVIDIA</small></td><td>Speech</td><td><span class="host ours">RHOBEAR</span></td><td class="num" data-label="Price">$0.0005 <small>/ min</small></td></tr><tr data-kind="3D"><td><b>TRELLIS</b><small>3D generation</small></td><td>3D</td><td><span class="host ours">RHOBEAR</span></td><td class="num" data-label="Price">Per model</td></tr><tr data-kind="Text"><td><b><img class="logo" src="/assets/light/logos/zai.png" alt="" width="20" height="20">GLM 5.3 Flash</b><small><code>glm-5.3-flash</code> · Z.ai</small></td><td>Text</td><td><span class="host"><img class="logo" src="/assets/light/logos/deepinfra.png" alt="" width="20" height="20">DeepInfra</span></td><td class="num" data-label="Price">$0.18 in · $0.60 out <small>/ M tokens</small></td></tr><tr data-kind="Text"><td><b><img class="logo" src="/assets/light/logos/google.png" alt="" width="20" height="20">Gemma 3 4B</b><small><code>google/gemma-3-4b-it</code> · Google</small></td><td>Text</td><td><span class="host"><img class="logo" src="/assets/light/logos/deepinfra.png" alt="" width="20" height="20">DeepInfra</span></td><td class="num" data-label="Price">$0.06 in · $0.12 out <small>/ M tokens</small></td></tr><tr data-kind="Text"><td><b><img class="logo" src="/assets/light/logos/mistral.png" alt="" width="20" height="20">Mistral Small 3.2 24B</b><small><code>mistralai/Mistral-Small-3.2-24B-Instruct-2506</code> · Mistral AI</small></td><td>Text</td><td><span class="host"><img class="logo" src="/assets/light/logos/deepinfra.png" alt="" width="20" height="20">DeepInfra</span></td><td class="num" data-label="Price">$0.09 in · $0.24 out <small>/ M tokens</small></td></tr><tr data-kind="Text"><td><b><img class="logo" src="/assets/light/logos/deepseek.png" alt="" width="20" height="20">DeepSeek V4 Flash 0731</b><small><code>deepseek-ai/DeepSeek-V4-Flash-0731</code> · DeepSeek</small></td><td>Text</td><td><span class="host"><img class="logo" src="/assets/light/logos/deepinfra.png" alt="" width="20" height="20">DeepInfra</span></td><td class="num" data-label="Price">$0.072 in · $0.216 out <small>/ M tokens</small></td></tr><tr data-kind="Text"><td><b><img class="logo" src="/assets/light/logos/deepseek.png" alt="" width="20" height="20">DeepSeek V4.1 Flash</b><small><code>deepseek-ai/DeepSeek-V4.1-Flash</code> · DeepSeek</small></td><td>Text</td><td><span class="host"><img class="logo" src="/assets/light/logos/deepinfra.png" alt="" width="20" height="20">DeepInfra</span></td><td class="num" data-label="Price">$0.24 in · $0.72 out <small>/ M tokens</small></td></tr><tr data-kind="Text"><td><b><img class="logo" src="/assets/light/logos/qwen.png" alt="" width="20" height="20">Qwen3 VL 30B</b><small><code>Qwen/Qwen3-VL-30B-A3B-Instruct</code> · Alibaba Qwen</small></td><td>Text</td><td><span class="host"><img class="logo" src="/assets/light/logos/deepinfra.png" alt="" width="20" height="20">DeepInfra</span></td><td class="num" data-label="Price">$0.18 in · $0.72 out <small>/ M tokens</small></td></tr><tr data-kind="Text"><td><b><img class="logo" src="/assets/light/logos/nvidia.png" alt="" width="20" height="20">Nemotron 3.5 Lightning</b><small><code>nvidia/NVIDIA-Nemotron-3.5-Lightning</code> · NVIDIA</small></td><td>Text</td><td><span class="host"><img class="logo" src="/assets/light/logos/deepinfra.png" alt="" width="20" height="20">DeepInfra</span></td><td class="num" data-label="Price">$0.072 in · $0.192 out <small>/ M tokens</small></td></tr><tr data-kind="Text"><td><b><img class="logo" src="/assets/light/logos/google.png" alt="" width="20" height="20">Gemma 4 31B turbo</b><small><code>google/gemma-4-31B-it-turbo</code> · Google</small></td><td>Text</td><td><span class="host"><img class="logo" src="/assets/light/logos/deepinfra.png" alt="" width="20" height="20">DeepInfra</span></td><td class="num" data-label="Price">$0.108 in · $0.408 out <small>/ M tokens</small></td></tr><tr data-kind="Text"><td><b><img class="logo" src="/assets/light/logos/deepseek.png" alt="" width="20" height="20">DeepSeek V4 Pro</b><small><code>deepseek-ai/DeepSeek-V4-Pro</code> · DeepSeek</small></td><td>Text</td><td><span class="host"><img class="logo" src="/assets/light/logos/deepinfra.png" alt="" width="20" height="20">DeepInfra</span></td><td class="num" data-label="Price">$1.56 in · $3.12 out <small>/ M tokens</small></td></tr><tr data-kind="Text"><td><b><img class="logo" src="/assets/light/logos/zai.png" alt="" width="20" height="20">GLM 5.3</b><small><code>zai-org/GLM-5.3</code> · Z.ai</small></td><td>Text</td><td><span class="host"><img class="logo" src="/assets/light/logos/deepinfra.png" alt="" width="20" height="20">DeepInfra</span></td><td class="num" data-label="Price">$1.08 in · $4.80 out <small>/ M tokens</small></td></tr><tr data-kind="Text"><td><b><img class="logo" src="/assets/light/logos/moonshot.png" alt="" width="20" height="20">Kimi K3.1 Pro</b><small><code>moonshotai/Kimi-K3.1-Pro</code> · Moonshot AI</small></td><td>Text</td><td><span class="host"><img class="logo" src="/assets/light/logos/deepinfra.png" alt="" width="20" height="20">DeepInfra</span></td><td class="num" data-label="Price">$2.40 in · $12.00 out <small>/ M tokens</small></td></tr></tbody>
+      </table></div>
+      <p class="note">Text prices are per million tokens, in and out. Pay as you go.</p>
+    </div>
+  </section>
+
+  <section class="band" id="built-on">
+    <div class="wrap center">
+      <p class="eyebrow reveal">Built on</p>
+      <h2 class="reveal">We build on open source.</h2>
+      <p class="lead reveal">These projects make what we host possible. Thank you to the people behind them.</p>
+    </div>
+    <div class="wrap">
+      <div class="grid reveal"><div class="card"><p class="name"><a href="https://github.com/QwenLM/Qwen3-TTS" rel="noopener">Qwen3-TTS</a></p><p>Our Premium voices.</p></div><div class="card"><p class="name"><a href="https://github.com/kyutai-labs/pocket-tts" rel="noopener">Pocket TTS</a></p><p>Our Standard voices, with voices from kyutai/tts-voices under CC BY 4.0.</p></div><div class="card"><p class="name"><a href="https://huggingface.co/nvidia" rel="noopener">NVIDIA Nemotron</a></p><p>Our live English speech recognition.</p></div><div class="card"><p class="name"><a href="https://github.com/microsoft/TRELLIS" rel="noopener">TRELLIS</a></p><p>Our 3D generation.</p></div><div class="card"><p class="name"><a href="https://pi.dev" rel="noopener">Pi</a></p><p>The default harness on our servers.</p></div></div>
+    </div>
+  </section>
+
+  <section class="band" id="get">
+    <div class="wrap center">
+      <p class="eyebrow reveal">Get it</p>
+      <h2 class="reveal">Three steps, one account.</h2>
+      <p class="lead reveal">The same RHOBEAR account works for everything you buy from us.</p>
+      <div class="actions reveal"><a class="btn" href="https://api.rhobear.ai/buy/api">Get an API key</a></div>
+    </div>
+    <div class="wrap">
+      <ol class="steps three reveal"><li><b>Sign in</b>With Apple, Google or a link we email you.</li><li><b>Pick</b>An API key. You pay our price per token.</li><li><b>Pay</b>Stripe takes the payment. Cancel a monthly plan any time.</li></ol>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-cols">
+      <nav aria-label="Products"><p>Products</p><a href="/mcp/">MCP connectors</a><a href="/buy/mcp">MCP packs</a><a href="/voice.html">Voice</a><a href="/#speech">Speech to text</a><a href="/herald.html">Herald</a><a href="/forge.html">Forge</a><a href="https://api.rhobear.ai/buy/api">API</a><a href="/catalog.html">Catalog</a><a href="/#server">Servers</a><a href="https://reviews.rhobear.ai/">Reviews</a></nav>
+      <nav aria-label="More"><p>More</p><a href="/#connect">How to connect</a><a href="https://community.rhobear.ai/">Community</a><a href="/tools.html">Tools</a><a href="/testing-grounds.html">Testing grounds</a><a href="/support.html">Support</a><a href="mailto:hello@rhobear.ai">Contact us</a></nav>
+      <nav aria-label="Safety and legal"><p>Safety and legal</p><a href="/child-safety.html">Child safety</a><a href="/report.html">Report a concern</a><a href="/law-enforcement.html">Law enforcement</a><a href="/usage-policy.html">Usage policy</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></nav>
+      <nav aria-label="Follow"><p>Follow</p><a href="https://github.com/rhobear-ai">GitHub</a><a href="https://x.com/rhobearai">X</a><a href="https://instagram.com/rhobear.ai">Instagram</a></nav>
+    </div>
+    <p>RHOBEAR is made by Sun Sponge LLC.</p>
+  </div>
+</footer>
+</body>
+</html>
